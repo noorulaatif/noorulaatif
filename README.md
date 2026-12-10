@@ -37,28 +37,7 @@ Learning ML and NLP concepts.| Exploring RAG, AI agents and memory-based systems
   <img src="https://img.shields.io/badge/Groq-AI-000000?style=for-the-badge&logo=groq&logoColor=white" />
   <img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-5B4BDB?style=for-the-badge" />
   <img src="https://img.shields.io/badge/SQLAlchemy-Database-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
-  </p>AI / ML Frameworks & Libraries
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=
-
-pytorch,tensorflow" />
-
-<img src="https://img.shields.io/badge /NumPy-013243?style=for-the-badge&logo= numpy&logoColor=white" />
-
-<img src="https://img.shields.io/badge
-
-/Pandas-150458?style=for-the-badge&logo=
-
-pandas&logoColor=white" />
-
-<img src="https://img.shields.io/badge /Matplotlib-11557C?style=for-the-badge" /
-
-<
-
-<img src="https://img.shields.io/badge /Scikit--learn-F7931E?style=for-the-badge &logo=scikitlearn&logoColor=white" /
->
+  
 </p>Programming: Python, Java
 
 AI Tools: OpenCode, Groq API
