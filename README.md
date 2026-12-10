@@ -28,27 +28,41 @@ Learning ML and NLP concepts.| Exploring RAG, AI agents and memory-based systems
 
 ---
 
-🛠️ Tools I Reach For
+🛠️ Tools & Technologies I Use
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,fastapi,react,tailwind,sqlite,arduino,eclipse,git,github" alt="Technology logos" />
-</p><p align="center">
-  <img src="https://img.shields.io/badge/OpenCode-AI%20Coding%20Tool-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Groq-AI-000000?style=for-the-badge&logo=groq&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-5B4BDB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-Database-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
-  
-</p>Programming: Python, Java
+💻 Development Tools
 
-AI Tools: OpenCode, Groq API
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,eclipse,arduino,git,github" />
+</p>🌐 Frameworks & Development
 
-Development: Arduino IDE, Eclipse IDE, VS Code
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=fastapi,react,tailwind,sqlite" />
+</p>🤖 AI & Machine Learning Tools
 
-Frameworks: FastAPI, React, Tailwind CSS
+<p align="left">
+  <img src="https://img.shields.io/badge/OpenCode-AI_Tool-black?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Groq-API-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ChromaDB-Vector_Database-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Sentence_Transformers-NLP-green?style=for-the-badge" />
+</p>🗄️ Database & Backend Technologies
 
-Database: SQLite, ChromaDB, SQLAlchemy
+- SQLite
+- SQLAlchemy
+- ChromaDB
 
-Version Control: Git, GitHub
+⚙️ Other Technologies
+
+- Git & GitHub
+- Arduino IDE
+- Eclipse IDE
+- OpenCode AI
+- Groq API
+
+🚀 Technologies Used in My Projects
+
+- PRECEDENT: FastAPI, React, Tailwind CSS, ChromaDB, SQLite, SQLAlchemy, Groq API, Sentence Transformers.
+- SMART FOCUS: Workstation Monitoring and Client-Server Architecture.
 ---
 
 🚀 Featured Projects
@@ -67,12 +81,22 @@ Version Control: Git, GitHub
 
 ---
 
-🎓 About Me
+👋 About Me
 
-- 🎓 B.Tech – Artificial Intelligence and Machine Learning
-- 🌱 Currently learning Machine Learning, NLP and Data Analytics.
-- 💡 Interested in AI, automation and IoT.
-- 🚀 Enjoy building projects and exploring new technologies.
+- 🎓 Interested in Artificial Intelligence, Machine Learning, Deep Learning, and Natural Language Processing (NLP).
+- 💻 Programming with Python (Basic) and Java (Basic).
+- 🤖 Exploring Prompt Engineering and AI-powered applications.
+- 📊 Learning Data Analytics fundamentals.
+- 🌐 Interested in Internet of Things (IoT) and Distributed Systems.
+- 🖥️ Exploring Workstation Monitoring, Client-Server Architecture, and Event Logging.
+- 🔍 Enjoy solving problems, researching new technologies, and learning through projects.
+- 🤝 Believe in teamwork, continuous learning, and sharing technical knowledge.
+
+🎯 My Goal
+
+To strengthen my technical skills, explore innovative technologies, and develop meaningful AI-based solutions to real-world problems.
+
+Always Learning | Always Exploring | Always Building 🚀
 
 ---
 
