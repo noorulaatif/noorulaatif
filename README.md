@@ -1,6 +1,6 @@
 ⚡ I build practical solutions with AI and software.
 
-I'm Noor Aatif Rahman — an Artificial Intelligence and Machine Learning student interested in building useful technology.
+I'm Noorul Aatif Rahman — an Artificial Intelligence and Machine Learning student interested in building useful technology.
 
 I enjoy turning ideas into working projects using AI, software development and problem-solving.
 
